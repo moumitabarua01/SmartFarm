@@ -1,0 +1,42 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// WiFi Configuration
+#define WIFI_SSID "your-wifi-ssid"
+#define WIFI_PASSWORD "your-wifi-password"
+
+// MQTT Configuration
+#define MQTT_BROKER "your-mqtt-broker-ip"
+#define MQTT_PORT 1883
+#define MQTT_USER "your-mqtt-username"
+#define MQTT_PASSWORD "your-mqtt-password"
+#define MQTT_CLIENT_ID "smartfarm-esp32-001"
+
+// API Configuration
+#define API_URL "http://your-backend-url:8000/api"
+#define API_KEY "your-api-key"
+
+// Device Configuration
+#define DEVICE_ID "esp32-001"
+#define DEVICE_NAME "SmartFarm Sensor Node 1"
+
+// Sensor Pins
+#define TEMP_HUMIDITY_PIN 4
+#define SOIL_MOISTURE_PIN 34
+#define LIGHT_SENSOR_PIN 35
+#define PH_SENSOR_PIN 36
+
+// Actuator Pins
+#define RELAY_1_PIN 2
+#define RELAY_2_PIN 15
+#define SERVO_PIN 18
+
+// Update Interval (milliseconds)
+#define UPDATE_INTERVAL 5000
+
+// OTA Configuration
+#define OTA_HOSTNAME "smartfarm-esp32"
+#define OTA_PASSWORD "your-ota-password"
+
+#endif // CONFIG_H
+
